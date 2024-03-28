@@ -2,7 +2,7 @@ Welcome to the Computer_generated_harmonic_sequence_rule_extractor wiki!
 
 # Table des matières
 
-- [Introduction](intro.md)
+- [Introduction](introduction.md)
 - [Guide de l'utilisateur](user_guide.md)
   - [Installation](install.md)
   - [Utilisation](usage.md)
