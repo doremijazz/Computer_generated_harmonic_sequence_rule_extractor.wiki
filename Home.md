@@ -4,5 +4,7 @@ Welcome to the Computer_generated_harmonic_sequence_rule_extractor wiki!
 
 - [Introduction](Introduction.md)
 - [User guide](User_guide.md)
-- [FAQ](FAQ_(Frequently_Asked_Questions).md)
+- [FAQ](faq-frequently-asked-questions.md)
+
+
 
